@@ -55,5 +55,20 @@ Changes made to the properties of a `gameObject` need to be updated to the scree
     game.player.height = 150;
     game.player.update();
 ***
+## Delete a `gameObject`
+A game object can be deleted using ``
+> DO NOT ATTEMPT TO CHANGE THE ID OF ANY `gameObject` AFTER SETTING IT FOR THE FIRST TIME
+### Usage
+    //Create and initialize a gameObject
+    game.objectName= new gameObject();
+    game.objectName.init(id, src, posY, posX, height, width);
+    //change a property
+    game.objectName.src = "https://www.somesite.com/picture.jpg";
+    //Update the changes to the screen
+    game.objectName.update();
+### Example
+    game.player.height = 150;
+    game.player.update();
+***
 
 Source Code: rseal.js
