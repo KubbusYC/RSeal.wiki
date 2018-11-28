@@ -10,8 +10,10 @@ GameObjects need the following properties to be completely set up:
 ## Create a new `gameObject`
 GameObjects are created without properties and then initialized with `gameObject.init()`.
 ### Usage
+    //Create new gameObject
     game.objectName = new gameObject();
-    game.objetName.init(id, image source, position Y, position X, height, width);
+    //initialize the gameObject
+    game.objetName.init(id, src, posY, posX, height, width);
 ### Example
     game.player = new gameObject();           
     game.player.init("player", "https://www.anyrandom.com/picture.png", 100, 100, 100, 100);
@@ -20,19 +22,38 @@ GameObjects are created without properties and then initialized with `gameObject
 ## Move an existing `gameObject` by amount
 Initialized gameObjects can be moved around the screen with `gameObject.move()`.
 ### Usage
+    //Create and initialize a gameObject
     game.objectName= new gameObject();
-    game.objectName.init(id, image source, position Y, position X, height, width);
-    game.objectName.move(delta Y, deltaX);
+    game.objectName.init(id, src, posY, posX, height, width);
+    //Move gameObject
+    game.objectName.move(dY, dX);
 ### Example
     game.player.move(5,5);
 ## Move an existing `gameObject` to coordinates
 Initialized gameObjects can be moved to a position using `gameObject.set()`
 ### Usage
+    //Create and initialize a gameObject
     game.objectName= new gameObject();
-    game.objectName.init(id, image source, position Y, position X, height, width);
-    game.objectName.set(position Y, position X);
+    game.objectName.init(id, src, posY, posX, height, width);
+    //Set new position of gameObject
+    game.objectName.set(posY, posX);
 ### Example
     game.player.set(500,50);
 ***
-## Change any property of a`gameObject`
+## Change any property of a `gameObject`
 Changes made to the properties of a `gameObject` need to be updated to the screen using `gameObject.update()`
+> DO NOT ATTEMPT TO CHANGE THE ID OF ANY `gameObject` AFTER SETTING IT FOR THE FIRST TIME
+### Usage
+    //Create and initialize a gameObject
+    game.objectName= new gameObject();
+    game.objectName.init(id, src, posY, posX, height, width);
+    //change a property
+    game.objectName.src = "https://www.somesite.com/picture.jpg";
+    //Update the changes to the screen
+    game.objectName.update();
+### Example
+    game.player.height = 150;
+    game.player.update();
+***
+
+Source Code: rseal.js
