@@ -10,5 +10,5 @@ I know this is sort of lackluster, but honestly who is going to use this?
 ## Engine Functionality
 ### Where to code the actual game?
 ### RSealSettings
-### gameObject
+### [gameObject](https://github.com/KubbusYC/RSeal/wiki/GameObjects)
 
