@@ -9,9 +9,24 @@
 ***
 ## ``RsUtilities.exclusiveID()``
 Returns a new string every time it is called
-### Usage
+### Example
     //set 3 variables to different strings
     var a = game.toolKit.exclusiveID();
     var b = game.toolKit.exclusiveID();
     var c = game.toolKit.exclusiveID();
+***
+## ``RsUtilities.px()``
+Converts dimensions in px-strings (from css) into int
+### Example
+    var distance = game.toolKit.px("200px");
+    //distance => 200
+    
+***
+## ``RsUtilities.y()``
+Converts a Y-coordinate [distance from bottom] into the css-conform format [distance from top]
+### Example
+    
+    game.player.posY = game.toolkit.y(200) + "px";
+    game.player.update();
+    
 ***
