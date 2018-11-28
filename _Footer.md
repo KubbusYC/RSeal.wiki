@@ -1,1 +1,1 @@
-_-- RSeal Documentation --_
+_-- [RSeal Documentation](https://github.com/KubbusYC/RSeal/wiki) --_
