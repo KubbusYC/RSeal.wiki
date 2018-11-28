@@ -6,7 +6,7 @@ I know this is sort of lackluster, but honestly who is going to use this?
 ### index.html
 ### rseal.js
 ### game.js
-
+***
 ## Engine Functionality
 ### Where to code the actual game?
 ### RSealSettings
