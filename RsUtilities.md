@@ -30,3 +30,11 @@ Converts a Y-coordinate [distance from bottom] into the css-conform format [dist
     game.player.update();
     
 ***
+## ``RsUtilities.getById()``
+Searches for a ```gameObject`` by its id.
+### Example
+    
+    game.toolkit.getById("player").posY = game.toolkit.y(200);
+    game.toolkit.getById("player").update;
+    
+***
